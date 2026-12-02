@@ -37,10 +37,10 @@ Ponderacions:
 | Sistema         | S1 | S2 | S3 | TOTAL |
 |-----------------|:--:|:--:|:--:|------:|
 | AlmostReal      |    |    |    |       |
-| GameTruk        |    |    |    |       |
-| GymLeveling     |    |    |    |       |
-| IHateSpan       |    |    |    |       |
-| La Fusta Làctea |    |    |    |       |
+| GameTruk        |  2 |  2 |  3 |     7 |
+| GymLeveling     |  1 |  1 |  1 |     3 |
+| IHateSpan       |  3 |  1 |  2 |     6 |
+| La Fusta Làctea |  1 |  1 |  2 |     5 |
 | MyBread         |    |    |    |       |
 | OfAI            |    |    |    |       |
 | UnderLabs       |    |    |    |       |
