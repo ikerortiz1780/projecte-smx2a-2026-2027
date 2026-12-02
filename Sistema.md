@@ -1,0 +1,1 @@
+![ofai](DIAGRAMA.png)
