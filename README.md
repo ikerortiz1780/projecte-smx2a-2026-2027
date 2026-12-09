@@ -302,7 +302,7 @@ També s’ha d’afegir seguretat, copias de seguretat diàries, protegir les c
 
 
 
-### OfAI
+### [OFAI](https://github.com/ikerortiz1780/ofai.git)
 
 #### 1.IDEA GENERAL
 OFAI es un model d'IA personal,
@@ -329,7 +329,14 @@ També no farem ús d'un model creat per nosaltres desde 0,
 si no que, en farem ús de models oberts d'us gratuit que els aconseguirem
 de la web "Ollama" i veurem altres opcions per correr els models d'Inteligencia Artificial
 
+<<<<<<< HEAD
 #### 3.ABAST
+=======
+Ofai no es una IA que estigui destinada a una sola empresa, sinó que es una IA que es desenvolupa
+amb una finalitat experimental i d'aprenentatge per veure que pot oferir la IA dins del sector mèdic
+
+#### 4.ABAST
+>>>>>>> f1ebe54 (README ACTUALITZACIÓ)
 L'abast del nostre projecte seria l'opinió de profesionals de l'informació que rebem de l'IA.
 Perque no podem solicitar l'ajuda d'Oftalmolegs,
 obviem el feedback dels professionals
@@ -355,6 +362,7 @@ de quin problema pot estar patint el pacient.
 
 Aquesta és la finalitat del nostre projecte.
 
+<<<<<<< HEAD
 ### UNDERLABS
 UnderLabs es una petita start-up que vol desenvolupar una plataforma tecnològica orientada al sector dels videojocs, dissenyada per oferir una solució integrada per a l’execució, la gestió i l’accés a continguts interactius de diferents entorns digitals.
 El sistema disposarà d’un entorn de programari propi, compatible amb diferents formats i sistemes de distribució de videojocs, tant físics com digitals, així com amb serveis i comptes vinculats a plataformes informàtiques externes.
@@ -369,3 +377,7 @@ En conjunt, la iniciativa pretén establir un ecosistema tecnològic integral di
 
 L'abast d'aquest projecte serà el següent: el sistema de programari propi, el servidor en línea i la pàgina web.
 El que no entra dins de l'abast: el maquinari on funcionarà el sistema i el perifèrics de marca pròpia.
+=======
+
+### LucasProject
+>>>>>>> f1ebe54 (README ACTUALITZACIÓ)
