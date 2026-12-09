@@ -369,6 +369,3 @@ En conjunt, la iniciativa pretén establir un ecosistema tecnològic integral di
 
 L'abast d'aquest projecte serà el següent: el sistema de programari propi, el servidor en línea i la pàgina web.
 El que no entra dins de l'abast: el maquinari on funcionarà el sistema i el perifèrics de marca pròpia.
-=======
-
-### LucasProject
